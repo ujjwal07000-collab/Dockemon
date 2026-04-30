@@ -1,4 +1,4 @@
-# DockTrack - Document Management System
+# Dockemon - DockTrack Document Management System
 
 A full-stack document management system built with React (Vite), Node.js/Express, and MongoDB.
 
