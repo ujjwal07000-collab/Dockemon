@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#0f2638"/>
+      <stop offset="0.34" stop-color="#315f86"/>
+      <stop offset="0.72" stop-color="#b9d1e1"/>
+      <stop offset="1" stop-color="#4b86b6"/>
+    </linearGradient>
+    <linearGradient id="mist" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#d7edf7" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#d7edf7" stop-opacity="0.62"/>
+      <stop offset="1" stop-color="#d7edf7" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="softBlur">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+    <path id="leafClump" d="M0 35c32-42 82-42 105-12 29-24 76-14 91 24 35-3 64 24 60 57-42 15-91 12-128-2-37 17-91 13-128-6-31 14-76 10-103-14 11-31 42-50 103-47z"/>
+  </defs>
+
+  <rect width="1280" height="720" fill="url(#sky)"/>
+  <path d="M0 204c160-42 270-17 405-25 137-8 218-69 358-46 177 29 301 9 517-57v644H0z" fill="#76a8ca" opacity="0.3"/>
+  <rect y="118" width="1280" height="432" fill="url(#mist)" filter="url(#softBlur)" opacity="0.52"/>
+
+  <g opacity="0.5" fill="#2e638c">
+    <rect x="353" y="120" width="23" height="610" transform="rotate(-6 364 425)"/>
+    <rect x="443" y="70" width="17" height="650" transform="rotate(4 452 395)"/>
+    <rect x="833" y="90" width="24" height="640" transform="rotate(7 845 410)"/>
+    <rect x="971" y="35" width="18" height="690" transform="rotate(-12 980 380)"/>
+    <path d="M360 224l138-76 10 20-148 92zM843 238l-128-71-9 18 136 90zM985 286l112-98 13 15-112 113z"/>
+  </g>
+
+  <g fill="#142c40">
+    <rect x="67" y="-26" width="72" height="780" transform="rotate(7 103 360)"/>
+    <rect x="1148" y="-33" width="72" height="790" transform="rotate(-13 1184 360)"/>
+    <rect x="1218" y="0" width="52" height="760" transform="rotate(6 1244 380)"/>
+    <path d="M111 224l170-148 21 24-177 166zM117 328l176-58 10 31-180 73zM1167 224L1025 62l-24 20 150 181zM1171 352l-262-88-10 31 270 105z"/>
+  </g>
+
+  <g fill="#183a55">
+    <rect x="199" y="-5" width="37" height="760" transform="rotate(-8 218 360)"/>
+    <rect x="1034" y="4" width="39" height="750" transform="rotate(10 1053 360)"/>
+    <path d="M222 233l210-104 14 27-215 120zM1051 270L924 138l-20 19 131 150z"/>
+  </g>
+
+  <g opacity="0.94">
+    <use href="#leafClump" x="-60" y="-20" fill="#12293a"/>
+    <use href="#leafClump" x="42" y="-32" fill="#183b58" transform="scale(.95)"/>
+    <use href="#leafClump" x="204" y="-44" fill="#143047" transform="scale(1.25 .92)"/>
+    <use href="#leafClump" x="438" y="-25" fill="#224d70" transform="scale(1.2 .96)"/>
+    <use href="#leafClump" x="675" y="-38" fill="#183b58" transform="scale(1.08 .92)"/>
+    <use href="#leafClump" x="887" y="-28" fill="#12293a" transform="scale(1.26 .98)"/>
+    <use href="#leafClump" x="1110" y="-40" fill="#17344d" transform="scale(1.06 .93)"/>
+  </g>
+
+  <g fill="#16334a">
+    <path d="M0 597c56-45 101-51 162-28 70-46 120-34 185 4 90-49 181-32 242 4 92-42 173-34 249 7 68-38 141-31 199 5 83-44 165-34 243 5v126H0z" opacity="0.64"/>
+    <path d="M0 650c110-42 185-21 285-32 108-12 205-39 327 2 140-46 260-11 367-8 117 4 184-32 301 22v86H0z" fill="#10273a"/>
+  </g>
+
+  <g fill="#0f2536">
+    <path d="M356 571c7-43 48-70 98-69h84c69 0 98 44 108 93H516c-18 0-30 13-30 31v94H370v-99c-14-7-21-23-14-50z"/>
+    <path d="M477 507c13-61 52-99 108-118l10 28c-33 14-60 39-75 78 35-19 68-12 90 23l-26 16c-21-32-52-27-85-1z"/>
+    <path d="M524 442l-20-101 25 88 55-84-38 100 86-45-74 62 99-4-103 25 60 61-80-44-8 83-20-82-59 61 39-82-87 23 77-45-89-34z"/>
+    <circle cx="606" cy="495" r="6" fill="#d3e2ea"/>
+    <path d="M386 710l18-120h38l-18 120zM464 710l12-118h38l-10 118z"/>
+  </g>
+
+  <g fill="#132d42" opacity="0.9">
+    <path d="M0 677c22-37 22-68 17-108 23 43 24 72 12 108zM45 681c13-44 9-82-3-129 34 50 37 91 18 129zM93 682c18-32 17-64 4-104 27 37 31 73 11 104z"/>
+    <path d="M1150 684c17-42 10-80-2-125 33 51 35 91 18 125zM1202 681c21-35 24-69 18-115 24 47 23 83-3 115zM1244 684c13-42 8-74-2-116 28 39 33 80 16 116z"/>
+  </g>
+</svg>
